@@ -1,0 +1,54 @@
+{
+  "emails": [
+    {
+      "id": 1,
+      "subject": "Claim Your Cash Prize",
+      "body": "Congratulations! You have won ₹50,000 in our lucky draw. Click the link below to claim your reward immediately."
+    },
+    {
+      "id": 2,
+      "subject": "Project Meeting Tomorrow",
+      "body": "Hi team, the project review meeting is scheduled for tomorrow at 10 AM. Please be prepared with your updates."
+    },
+    {
+      "id": 3,
+      "subject": "Exclusive Offer Just for You",
+      "body": "Get 90% OFF on all products today only. Limited-time offer. Shop now before it ends."
+    },
+    {
+      "id": 4,
+      "subject": "Assignment Submission Reminder",
+      "body": "This is a reminder that the Machine Learning assignment must be submitted before Friday evening."
+    },
+    {
+      "id": 5,
+      "subject": "URGENT: Account Verification Required",
+      "body": "Your bank account has been temporarily suspended. Verify your details immediately to restore access."
+    },
+    {
+      "id": 6,
+      "subject": "Lunch Plan",
+      "body": "Hey, are we still meeting at the cafeteria for lunch today around 1 PM?"
+    },
+    {
+      "id": 7,
+      "subject": "You Are Selected!",
+      "body": "You have been selected to receive a brand new smartphone absolutely free. Respond now to claim."
+    },
+    {
+      "id": 8,
+      "subject": "Internship Interview Schedule",
+      "body": "Your internship interview has been scheduled for Monday at 2 PM. Please confirm your availability."
+    },
+    {
+      "id": 9,
+      "subject": "Lottery Winner Notification",
+      "body": "You are the lucky winner of a ₹10 lakh lottery. Send your details to receive the prize amount."
+    },
+    {
+      "id": 10,
+      "subject": "Notes from Today's Lecture",
+      "body": "I've attached the notes from today's AI and Machine Learning lecture. Let me know if anything is missing."
+    }
+  ]
+}
